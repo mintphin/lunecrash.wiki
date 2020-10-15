@@ -15,4 +15,4 @@ This page teaches you how to install Lunecrash on your device.
 9. Once it's done, run ADB Sideload again and then execute `adb sideload Als-Lunecrash-XXXXXXXX-XXXX.zip`.
 10. Finally go back, run ADB sideload again and flash your [Erfan's UBports GSI](https://t.me/ErfanGSI) with `adb sideload ubports_GSI_installer_vX.zip`. More distros will be available later through GSIs, so you can use another GSI image in this step. Then reboot.
 
-Done! After rebooting you should see the Android One logo, then the screen should turn off and around 2-3 minutes later you should be able to press the power button and see the screen turn on. If not, repeat this guide, ensuring you did all steps correctly.
+Done! After rebooting you should see the Android One logo and then the Ubuntu Touch boot screen! If not, repeat this guide, ensuring you did all steps correctly.
