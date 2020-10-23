@@ -6,4 +6,4 @@ This guide will teach you how to build your own version of Lunecrash.
 4. Clone Lunecrash with `git clone https://github.com/mintphin/lunecrash`. If the download is too large, you can set the flag `--depth=1`.
 5. Do the desired modifications (optional)
 6. Start building by running `make_kerna_clang.sh` on a terminal.
-7. Once it's done you will find the resulting zip file in `output/Als-Lunecrash-XXXXXXXX-XXXX.zip` and in `output/arch/arm64/boot/dtbo.img`
+7. Once it's done you will find the resulting zip file in `output/Als-Lunecrash-XXXXXXXX-XXXX.zip` and the dtbo image in `output/arch/arm64/boot/dtbo.img`
