@@ -13,6 +13,6 @@ This page teaches you how to install Lunecrash on your device.
 7. Go to Advanced, then ADB sideload and slide to proceed.
 8. Flash [the Halium ramdisk found on Erfan's GSI announcement channel](https://t.me/ErfanGSI) with `adb sideload halium-ramdisk.zip`. If you get the following error: `adb: pre-KitKat sideload connection failed: closed` on Linux, run `adb kill-server` and then run `sudo adb start-server`
 9. Once it's done, run ADB Sideload again and then execute `adb sideload Als-Lunecrash-XXXXXXXX-XXXX.zip`.
-10. Finally go back, run ADB sideload again and flash your [Erfan's UBports GSI](https://t.me/ErfanGSI) with `adb sideload ubports_GSI_installer_vX.zip`. More distros will be available later through GSIs, so you can use another GSI image in this step. Then reboot.
+10. Finally go back, run ADB sideload again and flash [Erfan's UBports GSI Installer](https://t.me/ErfanGSI) with `adb sideload ubports_GSI_installer_vX.zip`. More distros will be available later through GSIs, so you can use another GSI image in this step. Then reboot.
 
 Done! After rebooting you should see the Android One logo and then the Ubuntu Touch boot screen! If not, repeat this guide, ensuring you did all steps correctly.
