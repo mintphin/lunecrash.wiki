@@ -5,8 +5,8 @@ This page teaches you how to install Lunecrash on your device.
 Files needed:
 - [Latest version of the Mi A3 Android 9 firmware](http://bigota.d.miui.com/V10.3.16.0.PFQMIXM/laurel_sprout_global_images_V10.3.16.0.PFQMIXM_20200324.0000.00_9.0_4a60d662bd.tgz)
 - [TWRP](https://forum.xda-developers.com/mi-a3/development/recovery-unofficial-twrp-recovery-t3963428) or another custom recovery
-- A Halium GSI:
-> - [Erfan's UBports GSI](https://build.lolinet.com/file/halium/GSI/)
+- A Halium GSI, like:
+    - [Erfan's UBports GSI](https://build.lolinet.com/file/halium/GSI/)
 - [Lunecrash kernel and dtbo](https://github.com/mintphin/lunecrash/releases)
 - [halium-ramdisk.zip](https://build.lolinet.com/file/halium/GSI/tools/halium-ramdisk.zip)
 
