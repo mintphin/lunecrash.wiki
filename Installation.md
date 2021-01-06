@@ -2,6 +2,8 @@ This page teaches you how to install Lunecrash on your device.
 
 **ATTENTION: Read flashing instructions before proceeding. Keep in mind this will delete your data, so keep local backups. This guide also assumes you have ADB and Fastboot already installed on your computer. If you're on Windows you can install [minimal ADB and Fastboot](https://forum.xda-developers.com/showthread.php?t=2317790). Or if you're on a Unix/Unix-like system you can download it from your package manager.**
 
+**IF YOUR PHONE HAS BEEN UPGRADED TO ANDROID 11 OFFICIALLY DON'T TRY THIS. OTHERWISE YOU'LL END UP WITH A HARD BRICKED PHONE**
+
 Files needed:
 - [Latest version of the Mi A3 Android 9 firmware](http://bigota.d.miui.com/V10.3.16.0.PFQMIXM/laurel_sprout_global_images_V10.3.16.0.PFQMIXM_20200324.0000.00_9.0_4a60d662bd.tgz)
 - [TWRP](https://forum.xda-developers.com/mi-a3/development/recovery-unofficial-twrp-recovery-t3963428) or another custom recovery
